@@ -17,5 +17,3 @@
 | --- | --- |
 | [Dash Ant Design](https://github.com/c0debeez/dash-antd-components) | Use Ant Design forms, inputs, and other UI components in Plotly Dash apps. |
 | [Dash Splash Plugin](https://github.com/c0debeez/dash-splash-plugin) | Add a configurable startup loading overlay to Dash apps, with animations and styling you can tailor to your app. |
-
-[Browse all public repositories](https://github.com/c0debeez?tab=repositories)
